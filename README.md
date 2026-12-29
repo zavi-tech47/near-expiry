@@ -268,7 +268,7 @@
 /* ===== Settings for hosting this page OUTSIDE Google (GitHub Pages) =====
    Paste your Apps Script web app URL (ends with /exec) between the quotes.
    Inside Google Apps Script this is ignored. */
-var API_URL = '';
+var API_URL = 'https://script.google.com/macros/s/AKfycbzTD-ctozYF5b2mvfBPAESh_-XHUwHadbkRRy8wlQFJA6FY6QVpcGHKrL67cqMp5B_x/exec';
 
 /* When the page is not running inside Apps Script, talk to the web app over the internet. */
 (function () {
